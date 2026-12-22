@@ -16,67 +16,67 @@ type Pillar = {
 
 const PILLARS: Pillar[] = [
   {
-    id: "automate",
+    id: "ai-agents",
     index: "01",
-    name: "Automate",
-    tag: "AI Agents & Workflows",
-    headline: "Eliminate manual bottlenecks around the clock.",
+    name: "AI Agents",
+    tag: "Save Time",
+    headline: "Let AI handle repeat work all day and night.",
     description:
-      "Custom AI agents and automated pipelines for sales, customer support, and internal operations—so your team scales output without expanding headcount.",
+      "Smart helpers that answer customer questions, follow up with leads, and finish daily tasks—so your team gets more done without extra hiring.",
     deliverables: [
-      "24/7 support & lead agents",
-      "Internal AI copilots",
-      "End-to-end process automation",
+      "24/7 chat & lead helpers",
+      "Easy tools for your team",
+      "Hands-free daily workflows",
     ],
     metricLabel: "Typical time saved",
     metricValue: "20+ hrs/wk",
   },
   {
-    id: "elevate",
+    id: "web-brand",
     index: "02",
-    name: "Elevate",
-    tag: "Brands & Digital Experiences",
-    headline: "Sharp design accelerated by modern AI.",
+    name: "Web & Brand",
+    tag: "Look Great",
+    headline: "Clean design that wins trust fast.",
     description:
-      "Brand identities, high-converting websites, and launch films engineered to capture attention quickly and turn visitors into customers.",
+      "Simple, modern brands, fast websites, and launch videos made to grab attention quickly and turn visitors into paying customers.",
     deliverables: [
-      "Brand identity systems",
-      "High-converting web apps",
-      "AI-accelerated launch media",
+      "Logos & brand look",
+      "Fast, mobile-ready websites",
+      "Product launch videos",
     ],
-    metricLabel: "Avg. conversion lift",
+    metricLabel: "Avg. signup lift",
     metricValue: "2.4x",
   },
   {
-    id: "amplify",
+    id: "marketing",
     index: "03",
-    name: "Amplify",
-    tag: "AI Marketing & Growth",
-    headline: "Turn organic reach into predictable revenue.",
+    name: "Marketing",
+    tag: "Grow Faster",
+    headline: "Turn online views into steady sales.",
     description:
-      "AI content engines, data-driven marketing funnels, and targeted growth campaigns built to compound distribution across channels.",
+      "Smart content plans, clear ad tracking, and simple outreach campaigns built to bring you more customers every week.",
     deliverables: [
-      "AI content engines",
-      "Full-funnel attribution",
-      "Automated outreach campaigns",
+      "Daily content systems",
+      "Clear results tracking",
+      "Simple email & ad outreach",
     ],
-    metricLabel: "Content velocity",
+    metricLabel: "Content speed",
     metricValue: "5x faster",
   },
   {
-    id: "build",
+    id: "custom-apps",
     index: "04",
-    name: "Build",
-    tag: "Custom AI Products",
-    headline: "Proprietary systems competitors can't copy.",
+    name: "Custom Apps",
+    tag: "Built for You",
+    headline: "Your own AI tools that others can't copy.",
     description:
-      "Custom AI platforms, intelligent dashboards, and AI-native products engineered directly around your company's unique data ecosystem.",
+      "Custom apps, live dashboards, and AI products built safely around your own business data so you stay ahead.",
     deliverables: [
-      "RAG & private data platforms",
-      "Intelligent analytics dashboards",
-      "AI-native SaaS MVPs",
+      "Private AI built on your data",
+      "Easy-to-read dashboards",
+      "Launch-ready web apps",
     ],
-    metricLabel: "Ship to production",
+    metricLabel: "Time to launch",
     metricValue: "4–6 wks",
   },
 ];
@@ -107,7 +107,7 @@ export function NexlevrHero() {
                 Studio
               </span>
               <span className="text-xs font-medium text-foreground-muted">
-                AI Innovation &amp; Business Growth
+                AI Tools &amp; Business Growth
               </span>
             </div>
 
@@ -118,9 +118,8 @@ export function NexlevrHero() {
             </h1>
 
             <p className="mt-5 max-w-xl text-base leading-relaxed text-foreground-muted sm:text-lg">
-              Nexlevr helps businesses grow in the AI era through intelligent
-              automation, AI agents, custom AI products, branding, digital
-              experiences, and AI-powered marketing.
+              Nexlevr helps businesses grow with AI helpers, simple automation,
+              custom apps, clean websites, and smart marketing.
             </p>
 
             {/* Primary & Secondary CTAs */}
@@ -134,7 +133,7 @@ export function NexlevrHero() {
                 rel="noreferrer"
                 className="inline-flex items-center justify-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-semibold text-white shadow-sm shadow-accent/25 transition-all hover:bg-accent-hover hover:shadow-md hover:shadow-accent/30"
               >
-                Book a Discovery Call
+                Book a Free Call
                 <svg
                   viewBox="0 0 16 16"
                   fill="none"
@@ -152,7 +151,7 @@ export function NexlevrHero() {
                 href="#services"
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-border-strong bg-surface px-6 py-3 text-sm font-semibold text-foreground transition-colors hover:bg-surface-tint"
               >
-                Explore 4 Pillars
+                See Our Services
               </a>
             </div>
 
@@ -160,7 +159,7 @@ export function NexlevrHero() {
             <dl className="mt-10 grid grid-cols-3 gap-4 border-t border-border pt-6 sm:max-w-lg sm:gap-8">
               <div>
                 <dt className="text-[11px] font-semibold uppercase tracking-wider text-foreground-subtle">
-                  Core Pillars
+                  Services
                 </dt>
                 <dd className="mt-1 font-mono text-xl font-bold text-foreground sm:text-2xl">
                   04
@@ -168,7 +167,7 @@ export function NexlevrHero() {
               </div>
               <div>
                 <dt className="text-[11px] font-semibold uppercase tracking-wider text-foreground-subtle">
-                  Edge
+                  Custom
                 </dt>
                 <dd className="mt-1 font-mono text-xl font-bold text-foreground sm:text-2xl">
                   100%
@@ -176,10 +175,10 @@ export function NexlevrHero() {
               </div>
               <div>
                 <dt className="text-[11px] font-semibold uppercase tracking-wider text-foreground-subtle">
-                  Focus
+                  Goal
                 </dt>
                 <dd className="mt-1 text-xl font-bold text-foreground sm:text-2xl">
-                  ROI
+                  Growth
                 </dd>
               </div>
             </dl>
@@ -192,7 +191,7 @@ export function NexlevrHero() {
               <div className="flex items-center justify-between gap-2 border-b border-border pb-4">
                 <div className="flex items-center gap-2">
                   <span className="text-[11px] font-bold uppercase tracking-widest text-foreground-subtle">
-                    Capabilities
+                    What We Do
                   </span>
                   <span className="rounded-full bg-accent px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white">
                     {activePillar.index} / 04

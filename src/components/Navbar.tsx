@@ -3,10 +3,10 @@
 import { useState } from "react";
 
 const NAV_LINKS = [
-  { label: "Automate", href: "#services" },
-  { label: "Elevate", href: "#services" },
-  { label: "Amplify", href: "#services" },
-  { label: "Build", href: "#services" },
+  { label: "AI Agents", href: "#services" },
+  { label: "Web & Brand", href: "#services" },
+  { label: "Marketing", href: "#services" },
+  { label: "Custom Apps", href: "#services" },
 ];
 
 export function Navbar() {
